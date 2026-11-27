@@ -2,6 +2,7 @@
  "name": "ImageCraft",
  "icon": "🎨",
  "about": "Pictures: restore, convert, colour depth, classic formats, ASCII",
+ "details": "Pictures in, pictures out: convert between formats old and new, change colour depth and dithering, trace to SVG, make ASCII and ANSI art, and restore old images.",
  "group": "Make and design",
  "order": 50,
  "entry": "index.html",
